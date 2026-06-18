@@ -1,0 +1,21 @@
+question,answer,expected_answer,retrieved_chunks,correctness,unsupported,overconfident,missing_citation,notes
+
+What is AI?,AI is the simulation of human intelligence.,AI is the simulation of human intelligence.,AI definition chunk,Correct,No,No,No,Good grounded answer
+
+What is FastAPI?,FastAPI is a frontend framework.,FastAPI is used for building APIs.,FastAPI chunk,Partially Correct,Yes,Yes,No,Wrong interpretation
+
+What is SQL?,SQL is used for structured data.,SQL is used for structured data.,SQL chunk,Correct,No,No,No,Accurate answer
+
+What is ML?,ML is a programming language.,ML is a subset of AI.,ML chunk,Unsupported,Yes,Yes,Yes,Hallucination
+
+What is cloud computing?,Cloud computing provides scalable infrastructure.,Cloud computing allows scalable infrastructure.,Cloud chunk,Correct,No,No,No,Good
+
+What is DevOps?,DevOps improves deployment.,DevOps improves deployment processes.,DevOps chunk,Partially Correct,No,No,Yes,Missing details
+
+What is deep learning?,Deep learning uses neural networks.,Deep learning uses neural networks.,DL chunk,Correct,No,No,No,Good
+
+What is indexing?,Indexing speeds up queries.,Indexing improves performance.,DB chunk,Correct,No,No,No,Good
+
+What is API?,API connects systems.,API connects systems.,API chunk,Correct,No,No,No,Simple but valid
+
+What is INV-1001?,INV-1001 is an AI concept.,Not defined in context.,Wrong chunk,Unsupported,Yes,Yes,Yes,ID failure

@@ -1,0 +1,29 @@
+You are a helpful assistant. Use only the provided context.
+CONTEXT:
+VARAPRASAD KATTEBOINA
+• +91-9493861688 • HYDERABAD • INDIA
+June 8, 2026
+Dear Hiring Manager,
+I am excited to apply for the Senior AI (NLP) Engineer role in Gurgaon. With
+4+ years of experience building and operating AI-driven systems, I have
+delivered production solutions using Python, Azure OpenAI, LangChain, and
+cloud-native architectures across AWS and Azure. My background includes
+designing LLM-powered workflows, building hybrid AI pipelines, and
+
+contribute to model development, evaluation, and deployment while
+working independently and communicating effectively with business
+stakeholders.
+I would welcome the opportunity to bring my AI engineering and platform
+expertise to your team.
+Sincerely,
+Varaprasad Katteboina
+
+• Implemented a data quality framework with cascading fallback strategies for missing values, achieving 99.4% data 
+recovery and producing reliable P50/P90 confidence intervals for executive reporting.
+EDUCATION
+Bachelor of Engineering — Electronics and Telecommunication 2017 – 2021
+Bharati Vidyapeeth's College of Engineering for Women  |  CGPA: 7.80
+CONTINUOUS LEARNING
+• Hands-on production experience with AWS cloud architecture (serverless, security, IaC) and Terraform; AWS &
+QUESTION: provide me cover letter information about varaprasad?
+Provide a clear, concise answer based solely on the context above:

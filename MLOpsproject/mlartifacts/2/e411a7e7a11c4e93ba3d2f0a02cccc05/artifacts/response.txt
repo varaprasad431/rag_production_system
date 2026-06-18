@@ -1,0 +1,15 @@
+**Varaprasad Katteboina Cover Letter**
+
+Dear Hiring Manager,
+
+I am excited to apply for the Senior AI (NLP) Engineer role at Varaprasad KATTEBOINA. With a strong background in AI and NLP, I am eager to contribute my expertise to your team.
+
+Over the past four years, I have accumulated extensive experience in building and operating AI-driven systems, delivering production solutions using Python, Azure OpenAI, LangChain, AWS, and Azure. My work has focused on designing LLM-powered workflows, developing hybrid AI pipelines, and contributing to model development, evaluation, and deployment. I thrive independently while effectively communicating with business stakeholders, ensuring seamless integration into your operations.
+
+My educational journey is marked by a Bachelor of Engineering degree in Electronics and Telecommunication from 2017-2021, complemented by a CGPA of 7.80. I am continuously engaged in learning and staying updated with the latest advancements in AI and cloud technologies, including AWS cloud architecture (serverless, security, IaC), Terraform, and hands-on production experience.
+
+I am eager to bring my technical prowess and passion for NLP to your team. Thank you for considering my application. I look forward to contributing my skills and opportunities to your success.
+
+Sincerely,
+
+Varaprasad Katteboina

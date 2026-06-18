@@ -1,0 +1,19 @@
+**Key Differences Between Docker and Kubernetes**
+
+1. **Purpose and Use Cases:**
+   - **Docker:** Primarily focuses on isolating containers using environment variables to ensure isolation from other processes, making it ideal for development testing and debugging.
+   - **Kubernetes:** Manages container instances in a scalable, dynamic environment, suitable for complex environments requiring scalability and state management.
+
+2. **Container Isolation:**
+   - **Docker:** Utilizes services like services.io or services.example.com to isolate containers from other processes, preventing interference between different containers.
+   - **Kubernetes:** Manages runtime environments with services like GKE or AKS, providing a more integrated and scalable infrastructure for container management.
+
+3. **Image Formats:**
+   - **Docker:** Supports multiple image formats, simplifying deployment across platforms.
+   - **Kubernetes:** Uses specific services (e.g., GKE) that provide the infrastructure for managing containers in clusters.
+
+4. **Runtime Environment:**
+   - **Docker:** Provides a runtime environment for each container instance.
+   - **Kubernetes:** Manages these environments, offering scalability and dynamic management of multiple containers within a cluster.
+
+In summary, Docker is focused on isolating containers with environment variables, while Kubernetes manages container instances in a scalable, dynamic system. Both are integral to containerization but serve different roles in deployment and management.

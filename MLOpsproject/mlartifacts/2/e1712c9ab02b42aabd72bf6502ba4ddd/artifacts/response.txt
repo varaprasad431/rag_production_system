@@ -1,0 +1,20 @@
+**Key Differences Between Docker and Kubernetes**
+
+1. **Container vs. Application**:
+   - **Docker**: Primarily focuses on containerization, enabling applications to run across different platforms without code changes. It is widely used in enterprise environments for scalable solutions.
+   - **Kubernetes**: A full-stack orchestration system that manages containers across distributed systems, offering flexibility and scalability beyond containerization.
+
+2. **Docker's Role**:
+   - Mainly in building and deploying containers, managing dependencies, and utilizing tools like Docker Compose for multi-container applications.
+
+3. **Kubernetes' Role**:
+   - Manages and scales containers across environments, using services such as Kubernetes clusters and auto-scaling features for dynamic resource management.
+
+4. **Shared Features**:
+   - Both use dependency management (Docker's Dockerfile syntax, Kubernetes' Kubernetes CLI) and containerization tools (Docker Compose vs. Kube容器).
+
+5. **Use Cases**:
+   - **Docker**: Ideal for building scalable applications, deploying containers in enterprise settings.
+   - **Kubernetes**: Suitable for managing and scaling across distributed systems, cloud services, and various environments.
+
+In summary, Docker is focused on containerization and deployment, while Kubernetes offers orchestration and management capabilities for distributing containers across different environments.

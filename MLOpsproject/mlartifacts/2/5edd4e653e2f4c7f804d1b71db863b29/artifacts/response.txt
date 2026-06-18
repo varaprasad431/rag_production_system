@@ -1,0 +1,20 @@
+Certainly! Below is the information extracted from Varaprasad Katteboina's cover letter for Gurgaon:
+
+---
+
+**Varaprasad Katteboina**  
++91-9493861688 | HYDERABAD | INDIA  
+June 8, 2026  
+
+Dear Hiring Manager,  
+
+I am writing to express my enthusiasm for the Senior AI (NLP) Engineer position at Gurgaon. With over four years of experience in building and operating AI-driven systems, I have successfully delivered production solutions using Python, Azure OpenAI, LangChain, and cloud-native architectures across AWS and Azure. My background includes designing LLM-powered workflows, building hybrid AI pipelines, and contributing to model development, evaluation, and deployment while working independently and communicating effectively with business stakeholders.  
+
+I am excited about the opportunity to bring my expertise in AI engineering and platform development to your team. Thank you for considering my application, and I look forward to the possibility of joining your team soon.  
+
+Sincerely,  
+Varaprasad Katteboina  
+
+--- 
+
+Let me know if you need further details!

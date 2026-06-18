@@ -1,0 +1,27 @@
+**Key Differences Between Docker and Kubernetes**
+
+1. **Focus and Scope:**
+   - **Docker:** Primarily focuses on containerization by creating and managing individual containers using the Docker Compose framework. It is versatile for development, testing, and CI/CD pipelines.
+   - **Kubernetes:** Specializes in managing and orchestrating containers across multiple environments. It handles orchestration tasks, resource management, scaling, and fault tolerance.
+
+2. **Container Management:**
+   - **Docker:** Manages container creation, deployment, and lifecycle through tools like `docker build` or `docker compose`.
+   - **Kubernetes:** Manages containers using services such as `kubernetes`, `gke`, and cloud-native platforms, ensuring scalability and resource management.
+
+3. **Resource Handling:**
+   - **Docker:** Uses a protocol (Docker Compose) to manage resources and ensure consistency across containers.
+   - **Kubernetes:** Provides tools like `auto-scaling` and `load balancing` for automatic scaling based on demand, enhancing efficiency in cloud environments.
+
+4. **Scalability:**
+   - **Docker:** Manages scalability by allowing dynamic container creation on a per-instance basis, which can be resource-intensive.
+   - **Kubernetes:** Automatically scales based on demand using services that manage pods or nodes, simplifying deployment and scaling.
+
+5. **Orchestration Tasks:**
+   - **Docker:** Not primarily used for orchestration tasks; it focuses on container creation and management.
+   - **Kubernetes:** Manages orchestration through tools like `kubernetes cluster` or `gke`, ensuring containers are deployed and managed effectively.
+
+6. **Cloud Environments:**
+   - **Docker:** Widely supported across various platforms, making it suitable for development and CI/CD pipelines in different environments.
+   - **Kubernetes:** Specializes in cloud-native applications, offering robust orchestration for containerized infrastructure on AWS, Azure, and other cloud services.
+
+In summary, Docker is focused on creating and managing individual containers, while Kubernetes manages these containers across environments and scales them effectively. Both are essential tools in containerization, with Docker being more general-purpose and Kubernetes serving a specialized role in cloud-native applications.

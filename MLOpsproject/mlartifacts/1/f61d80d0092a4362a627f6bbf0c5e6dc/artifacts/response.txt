@@ -1,0 +1,1 @@
+RAG stands for Reliability, Accuracy, Generality, and Timeliness. It is a method used to organize information effectively by ensuring the source material is consistent (reliability), correct (accuracy), broadly applicable (generality), and up-to-date (timeliness).

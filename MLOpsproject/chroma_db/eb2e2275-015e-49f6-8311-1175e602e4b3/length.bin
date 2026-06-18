@@ -1,0 +1,5 @@
+AI Platform Team — SalesBot (Enphase AI Copilot)
+• Architected and deployed SalesBot — a production multi-agent NL2SQL chatbot on Microsoft Teams serving 200+ 
+sales professionals, built on AWS Bedrock (Claude Haiku) with the Strands Agent framework for autonomous tool 
+orchestration.
+• Designed end-to-end agentic architecture with self-correcting query pipelines: three-tier LLM context sy

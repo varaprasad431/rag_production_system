@@ -1,0 +1,52 @@
+[
+{
+"question": "What is AI?",
+"answer": "AI is the simulation of human intelligence.",
+"contexts": [
+"AI is the simulation of human intelligence."
+],
+"faithfulness": 1.0,
+"answer_relevance": 1.0,
+"context_relevance": 1.0
+},
+{
+"question": "What is machine learning?",
+"answer": "Machine learning is a subset of AI that learns from data.",
+"contexts": [
+"Machine learning is a subset of AI."
+],
+"faithfulness": 0.9,
+"answer_relevance": 1.0,
+"context_relevance": 0.9
+},
+{
+"question": "What is SQL used for?",
+"answer": "SQL is used for managing structured data.",
+"contexts": [
+"SQL is used for managing structured data."
+],
+"faithfulness": 1.0,
+"answer_relevance": 1.0,
+"context_relevance": 1.0
+},
+{
+"question": "What is FastAPI?",
+"answer": "FastAPI is a frontend framework.",
+"contexts": [
+"FastAPI is used for building APIs."
+],
+"faithfulness": 0.2,
+"answer_relevance": 0.6,
+"context_relevance": 1.0
+},
+{
+"question": "What is deep learning?",
+"answer": "Deep learning uses neural networks.",
+"contexts": [
+"Deep learning uses neural networks."
+],
+"faithfulness": 1.0,
+"answer_relevance": 1.0,
+"context_relevance": 1.0
+}
+]

@@ -1,0 +1,52 @@
+[
+{
+"question": "What is Artificial Intelligence?",
+"expected_answer": "Artificial Intelligence is the simulation of human intelligence.",
+"expected_keywords": ["AI", "simulation", "intelligence"]
+},
+{
+"question": "What is machine learning?",
+"expected_answer": "Machine learning is a subset of AI that learns from data.",
+"expected_keywords": ["machine learning", "subset of AI"]
+},
+{
+"question": "What is deep learning?",
+"expected_answer": "Deep learning uses neural networks.",
+"expected_keywords": ["deep learning", "neural networks"]
+},
+{
+"question": "What is FastAPI used for?",
+"expected_answer": "FastAPI is used for building APIs.",
+"expected_keywords": ["FastAPI", "APIs"]
+},
+{
+"question": "What is SQL used for?",
+"expected_answer": "SQL is used for managing structured data.",
+"expected_keywords": ["SQL", "structured data"]
+},
+{
+"question": "What improves database performance?",
+"expected_answer": "Database indexing improves performance.",
+"expected_keywords": ["indexing", "performance"]
+},
+{
+"question": "What is cloud computing?",
+"expected_answer": "Cloud computing allows scalable infrastructure.",
+"expected_keywords": ["cloud", "scalable"]
+},
+{
+"question": "What is DevOps?",
+"expected_answer": "DevOps improves deployment processes.",
+"expected_keywords": ["DevOps", "deployment"]
+},
+{
+"question": "What are neural networks used for?",
+"expected_answer": "Neural networks are used for learning patterns.",
+"expected_keywords": ["neural networks", "patterns"]
+},
+{
+"question": "What is AI used for?",
+"expected_answer": "AI is used across industries like NLP and computer vision.",
+"expected_keywords": ["AI", "industries"]
+}
+]

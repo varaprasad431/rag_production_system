@@ -1,0 +1,23 @@
+Context: LangSmith, Hugging Face Transformers, scikit-learn, LightGBM, XGBoost, 
+PyTorch
+LLM & Agentic AI Multi-Agent Orchestration, NL2SQL, Retrieval-Augmented Generation (RAG), 
+Prompt Engineering, LLM-as-a-Judge Evaluation, Guardrails & Hallucination 
+Mitigation, Tool-Use Agents, Function Calling
+Cloud & Infra AWS (Lambda, API Gateway, S3, RDS, DynamoDB, Secrets Manager, 
+CloudWatch, SageMaker), Terraform IaC, Docker, CI/CD (Bitbucket 
+Pipelines), Git
+
+and monitoring; managed CI/CD for model deployment using Docker and cloud-native services.
+• Acted as technical lead on multiple concurrent client engagements; conducted code reviews, designed system 
+architectures, mentored junior engineers, and presented technical solutions to client leadership.
+KEY TECHNICAL PROJECTS
+Production Text-to-SQL Data Analyst Agent (SalesBot)
+• Autonomous multi-agent system that converts natural-language business questions into validated SQL and live
+
+• Designed next-generation multi-agent architecture using LangGraph with specialized sub-agents (SQL Generator, 
+Data Validator, Visualization Agent, Forecasting Agent) coordinated by a supervisor agent with shared state 
+management and conditional routing.
+• Architected Model Context Protocol (MCP) integration to expose enterprise data sources to agents through a 
+standardized interface, plus a hybrid LLM strategy (Claude Haiku for high-volume NL2SQL, Gemini for complex
+Question: What are the key differences between Docker and Kubernetes?
+Answer:
